@@ -1,4 +1,3 @@
-```
 # Kubeadm Installation Guide
 
 This guide outlines the steps needed to set up a Kubernetes cluster using `kubeadm`.
@@ -183,7 +182,7 @@ This guide outlines the steps needed to set up a Kubernetes cluster using `kubea
 ```bash
 kubectl get nodes
 
-
+```
 
    <img src="https://raw.githubusercontent.com/faizan35/kubernetes_cluster_with_kubeadm/main/Img/nodes-connected.png" width="70%">
 
@@ -191,4 +190,4 @@ kubectl get nodes
 
 ## Verify Container Status on Worker Node
 <img src="https://github.com/user-attachments/assets/c3d3732f-5c99-4a27-a574-86bc7ae5a933" width="70%">
-```
+
